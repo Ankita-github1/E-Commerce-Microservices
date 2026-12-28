@@ -1,0 +1,5 @@
+package com.example.PaymentService.Entities;
+
+public enum Status {
+    PENDING,SUCCESS,FAILED,AUTHORIZED,CAPTURED,EXPIRED,REFUND_REQUIRED,REFUND_PENDING,REFUNDED
+}
